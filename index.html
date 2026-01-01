@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Premium Secure Panel</title><link rel="stylesheet" href="style.css" /></head>
+<body><div class="app">
+<div id="login" class="card active"><h2>Secure Access</h2>
+<p class="sub">Enter Master Key</p>
+<input id="keyInput" type="password" placeholder="Enter Key" />
+<button onclick="login()">Login</button><p id="loginMsg" class="msg"></p></div>
+<div id="panel" class="card">
+<div class="top"><h2>Loss Recover Panel</h2><p id="clock"></p></div>
+<div class="resultBox"><span id="prev"></span><span id="current"></span><span id="next"></span></div>
+<div class="history"><h3>Last 50 Results</h3><ul id="historyList"></ul></div>
+<button class="logout" onclick="logout()">Logout</button></div></div>
+<script src="key.js"></script><script src="script.js"></script></body></html>
